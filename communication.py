@@ -185,8 +185,8 @@ class Peer2PeerNetwork(Network):
                                                   round=self.round_idx)
                 silo_batch_loss.append(batch_loss)
 
-        if self.model == "CDL_FADNet" and self.round_idx == 0:
-            model.net.copy_weight_main2supp()
+            if self.model == "CDL_FADNet" and self.round_idx == 0:
+                model.net.copy_weight_main2supp()
 
         # write logs
         if ((self.round_idx - 1) % self.log_freq == 0) and write_results:
