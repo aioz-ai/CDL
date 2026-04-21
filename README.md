@@ -36,13 +36,13 @@ pip install -r requirements.txt
 ### Datasets
 
 * For UDACITY+ dataset, we provide:
-    * The split train/test dataset for GAIA network at [link](https://vision.aioz.io/f/aa717ba5c0cd4b06975e/?dl=1). You can download and extract them into "data/driving_udacity/" folder.
+    * The split train/test dataset for GAIA network at [link](https://huggingface.co/datasets/aiozai/DFL_framework/resolve/main/driving_udacity.zip). You can download and extract them into "data/driving_udacity/" folder.
 
 * For GAZEBO dataset, we provide:
-    * The original dataset and the split train/test dataset for GAIA network at [link](https://vision.aioz.io/f/79afffd7fc444ba9ba0d/?dl=1). You can download and extract them into "data/driving_gazebo/" folder.
+    * The original dataset and the split train/test dataset for GAIA network at [link](https://huggingface.co/datasets/aiozai/DFL_framework/resolve/main/driving_gazebo.zip). You can download and extract them into "data/driving_gazebo/" folder.
 
 * For CARLA dataset, we provide:
-    * The original dataset and the split train/test dataset for GAIA network at [link](https://vision.aioz.io/f/9091c519b3904a4695ab/?dl=1). You can download and extract them into "data/driving_carla/" folder.
+    * The original dataset and the split train/test dataset for GAIA network at [link](https://huggingface.co/datasets/aiozai/DFL_framework/resolve/main/driving_carla.zip). You can download and extract them into "data/driving_carla/" folder.
 
 ### Networks
 
@@ -81,7 +81,7 @@ bash train_udacity_gaia.sh
 
 ### Pretrained models and Testing
 
-We provide the pretrained models which are trained on UDACITY+ dataset with GAIA network by our method at the last epoch. Please download at [link](https://vision.aioz.io/f/e97c08a4c3014e52a478/?dl=1) and extracted them into the "pretrained_models/DRIVING-UDACITY_GAIA/" folder.
+We provide the pretrained models which are trained on UDACITY+ dataset with GAIA network by our method at the last epoch. Please download at [link](https://huggingface.co/aiozai/CDL/resolve/main/DRIVING-UDACITY_GAIA.zip) and extracted them into the "pretrained_models/DRIVING-UDACITY_GAIA/" folder.
 
 The models can be evaluated in UDACITY+ train and test set via:
 ```
